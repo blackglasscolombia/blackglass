@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://blackglasscolombia.github.io/blackglass/sitemap.xml
